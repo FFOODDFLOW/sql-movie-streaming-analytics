@@ -54,33 +54,33 @@ Analytics logic is encapsulated in SQL views under an `analytics` schema, allowi
 ---
 
 ### Headline Metrics
-![Totals](screenshots/01_kpi_totals.png)
+![Totals](Screenshots/01_kpi_totals.png)
 
 ---
 
 ### Engagement Metrics
 
 #### Daily Active Users (DAU)
-![DAU](screenshots/03_dau_trend.png)
+![DAU](Screenshots/03_dau_trend.png)
 
 #### Weekly Active Users (WAU)
-![WAU](screenshots/05_wau_trend.png)
+![WAU](Screenshots/05_wau_trend.png)
 
 #### Monthly Active Users (MAU)
-![MAU](screenshots/04_mau_trend.png)
+![MAU](Screenshots/04_mau_trend.png)
 
 ---
 
 ### Content Performance
 
 #### Top Movies by Watch Time
-![Top Movies](screenshots/06_top_movies_watch_time.png)
+![Top Movies](Screenshots/06_top_movies_watch_time.png)
 
 #### Top Genres by Watch Time
-![Top Genres](screenshots/07_top_genres_watch_time.png)
+![Top Genres](Screenshots/07_top_genres_watch_time.png)
 
 #### Top Users by Watch Time
-![Top Users](screenshots/08_top_users_watch_time.png)
+![Top Users](Screenshots/08_top_users_watch_time.png)
 
 ---
 
@@ -88,10 +88,10 @@ Analytics logic is encapsulated in SQL views under an `analytics` schema, allowi
 
 #### Top Movies by Average Rating
 *(minimum 5 ratings to reduce noise)*  
-![Movie Ratings](screenshots/09_movie_ratings.png)
+![Movie Ratings](Screenshots/09_movie_ratings.png)
 
 #### Average Rating by Genre
-![Genre Ratings](screenshots/10_genre_ratings.png)
+![Genre Ratings](Screenshots/10_genre_ratings.png)
 
 ---
 
@@ -99,7 +99,7 @@ Analytics logic is encapsulated in SQL views under an `analytics` schema, allowi
 
 Average completion is calculated as: minutes_watched/runtime_min
 
-![Completion](screenshots/11_movie_completion.png)
+![Completion](Screenshots/11_movie_completion.png)
 
 ---
 
@@ -107,7 +107,7 @@ Average completion is calculated as: minutes_watched/runtime_min
 
 High engagement does not always correlate with higher ratings, showing that watch time alone is not a sufficient proxy for user satisfaction.
 
-![Watch vs Rating](screenshots/12_watch_vs_rating.png)
+![Watch vs Rating](Screenshots/12_watch_vs_rating.png)
 
 ---
 
